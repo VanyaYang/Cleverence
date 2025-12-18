@@ -1,0 +1,7 @@
+C:\Users\ivank\source\repos\Test2\Test2\bin\Debug\Test2.exe.config
+C:\Users\ivank\source\repos\Test2\Test2\bin\Debug\Test2.exe
+C:\Users\ivank\source\repos\Test2\Test2\bin\Debug\Test2.pdb
+C:\Users\ivank\source\repos\Test2\Test2\obj\Debug\Test2.csproj.AssemblyReference.cache
+C:\Users\ivank\source\repos\Test2\Test2\obj\Debug\Test2.csproj.CoreCompileInputs.cache
+C:\Users\ivank\source\repos\Test2\Test2\obj\Debug\Test2.exe
+C:\Users\ivank\source\repos\Test2\Test2\obj\Debug\Test2.pdb

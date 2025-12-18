@@ -1,0 +1,8 @@
+C:\Users\ivank\source\repos\Testovoe\Testovoe\bin\Debug\Testovoe.exe.config
+C:\Users\ivank\source\repos\Testovoe\Testovoe\bin\Debug\Testovoe.exe
+C:\Users\ivank\source\repos\Testovoe\Testovoe\bin\Debug\Testovoe.pdb
+C:\Users\ivank\source\repos\Testovoe\Testovoe\obj\Debug\Testovoe.csproj.AssemblyReference.cache
+C:\Users\ivank\source\repos\Testovoe\Testovoe\obj\Debug\Testovoe.csproj.CoreCompileInputs.cache
+C:\Users\ivank\source\repos\Testovoe\Testovoe\obj\Debug\Testovoe.exe
+C:\Users\ivank\source\repos\Testovoe\Testovoe\obj\Debug\Testovoe.pdb
+C:\Users\ivank\source\repos\Testovoe\Testovoe\obj\Debug\Testovoe.exe.config
